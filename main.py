@@ -9,8 +9,8 @@ import tempfile
 
 LINE = (
     "Roast chicken: slide cold butter and thyme under the skin \u2014 "
-    "it crackles golden, the meat stays juicy, and Grandma claims "
-    "every crispy bit is hers."
+    "it crackles golden, the meat stays juicy, and Grandma already "
+    "claimed every crispy bit."
 )
 
 
@@ -30,6 +30,10 @@ def main():
         with os.fdopen(fd, "wb") as f:
             f.write(data)
         os.replace(tmp, path)
+        # Read-back: prove the shipped file is byte-identical to what
+        # we wrote, so a silent short write can never ship a bad entry.
+        with open(path, "rb") as f:
+            assert f.read() == data, "entry.txt read-back mismatch"
     except BaseException:
         try:
             os.unlink(tmp)
