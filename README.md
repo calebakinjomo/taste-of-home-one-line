@@ -8,7 +8,7 @@ An entry for [Taste of Home: One Line, One Trick](https://make.fun/bounty/u-jack
 
 ## The line
 
-> Roast chicken: slide cold butter and thyme under the skin — it crackles golden, the meat stays juicy, and Grandma claims every crispy bit is hers.
+> Roast chicken: slide cold butter and thyme under the skin — it crackles golden, the meat stays juicy, and Grandma already claimed every crispy bit.
 
 One dish, one trick: cold butter and thyme under the skin is the move that
 turns a plain Sunday roast into the chicken everyone fights over — crackling
